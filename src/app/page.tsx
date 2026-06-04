@@ -46,9 +46,13 @@ export default function LandingPage() {
         {
           name: "Faculty",          id: "#faculty"},
         {
+          name: "Partnerships",          id: "#social-proof"},
+        {
           name: "FAQ",          id: "#faq"},
         {
           name: "Contact",          id: "#contact"},
+        {
+          name: "Footer",          id: "#footer"},
       ]}
       brandName="Ali Public School"
     />
@@ -162,9 +166,9 @@ export default function LandingPage() {
         {
           id: "1",          name: "Mr. Ali Khan",          role: "Principal",          description: "With over 20 years of experience in education, Mr. Khan leads our school with vision and dedication.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Eg1AiJSxjX7vVB2sEvTJvMylEA/uploaded-1780585284737-5sdg6eaw.jpg",          imageAlt: "Mr. Ali Khan"},
         {
-          id: "2",          name: "Mrs. Kavita Sharma",          role: "Head of Academics",          description: "Mrs. Sharma ensures our curriculum is innovative and aligned with the highest educational standards.",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-indian-man-posing-studio_23-2150692793.jpg",          imageAlt: "Mrs. Kavita Sharma"},
+          id: "2",          name: "Mrs. Kavita Sharma",          role: "Head of Academics",          description: "Mrs. Sharma ensures our curriculum is innovative and aligned with the highest educational standards.",          imageSrc: "https://images.unsplash.com/photo-1573496359142-b8d87734bba7?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",          imageAlt: "Mrs. Kavita Sharma"},
         {
-          id: "3",          name: "Mr. Rajesh Gupta",          role: "Senior Science Teacher",          description: "Mr. Gupta inspires students with his engaging science lessons and hands-on experiments.",          imageSrc: "http://img.b2bpic.net/free-photo/woman-teaching-classroom_23-2151696411.jpg",          imageAlt: "Mr. Rajesh Gupta"},
+          id: "3",          name: "Mr. Rajesh Gupta",          role: "Senior Science Teacher",          description: "Mr. Gupta inspires students with his engaging science lessons and hands-on experiments.",          imageSrc: "https://images.unsplash.com/photo-1587825595449-f027376c9e01?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",          imageAlt: "Mr. Rajesh Gupta"},
         {
           id: "4",          name: "Ms. Pooja Singh",          role: "Sports Coordinator",          description: "Ms. Singh promotes physical fitness and teamwork through various sports programs.",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-stretching-hands-as-inviting-come-blue-gingham-pajama-shirt-looking-amiable-front-view_176474-44433.jpg",          imageAlt: "Ms. Pooja Singh"},
       ]}
